@@ -1,0 +1,30 @@
+# Build outputs
+build/
+build*/
+out/
+cmake-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CMakeScripts/
+compile_commands.json
+Testing/
+
+# Downloaded ONNX Runtime static library (exceeds GitHub file size limits)
+ThirdParty/onnxruntime/
+onnxruntime*.tar.gz
+
+# IDEs & OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+*.xcworkspace
+*.xcuserstate
+IDEWorkspaceChecks.plist
+xcshareddata/
+*.DS_Store
+Thumbs.db

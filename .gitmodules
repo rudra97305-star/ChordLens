@@ -1,0 +1,6 @@
+[submodule "ThirdParty/JUCE"]
+	path = ThirdParty/JUCE
+	url = https://github.com/juce-framework/JUCE.git
+[submodule "ThirdParty/RTNeural"]
+	path = ThirdParty/RTNeural
+	url = https://github.com/jatinchowdhury18/RTNeural.git
